@@ -1,10 +1,11 @@
 # mnfe
 
-Explicit finite element solver for microneedle (MN) insertion into skin, written for the paper
-"Uncertainty-aware inverse design of 3D-printed microneedles: learning the gap between design and print
-in low-cost stereolithography" (manuscript in preparation).
+Explicit FE solver for microneedle insertion into skin
 
-The model is two-dimensional axisymmetric: a rigid MN with a spherical tip is pushed into three-layer skin
+Code for the paper "Uncertainty-aware inverse design of 3D-printed microneedles: learning the gap between
+design and print in low-cost stereolithography" (manuscript in preparation).
+
+The model is two-dimensional axisymmetric: a rigid microneedle (MN) with a spherical tip is pushed into three-layer skin
 (stratum corneum, dermis, hypodermis), and failed skin elements are eroded. In the paper it was used to
 cross-check the mean force between 50 and 200 µm computed with ANSYS Explicit Dynamics.
 
